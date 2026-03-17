@@ -1,0 +1,91 @@
+Metric,Group_A,Group_B,Mean_A,Mean_B,Difference,Pct_Diff,t_statistic,p_value,Cohens_d,Effect_Size,Significant
+CPA,Email,Facebook,634.4865,652.2992,17.8127,2.8074,-2.1904,0.02849676445828482,0.017,negligible,True
+CPA,Email,Google Ads,634.4865,643.5534,9.0669,1.429,-1.139,0.25471200411022193,0.0088,negligible,False
+CPA,Email,Instagram,634.4865,640.71,6.2235,0.9809,-0.8107,0.41755490279041596,0.0063,negligible,False
+CPA,Email,Website,634.4865,639.451,4.9645,0.7824,-0.6377,0.5236666380695678,0.0049,negligible,False
+CPA,Email,YouTube,634.4865,637.954,3.4675,0.5465,-0.4475,0.6545270075552371,0.0035,negligible,False
+CPA,Facebook,Google Ads,652.2992,643.5534,-8.7459,-1.3408,1.0444,0.2963002108829765,-0.0081,negligible,False
+CPA,Facebook,Instagram,652.2992,640.71,-11.5892,-1.7767,1.4299,0.15275178318565133,-0.0111,negligible,False
+CPA,Facebook,Website,652.2992,639.451,-12.8483,-1.9697,1.5655,0.11747749454138447,-0.0121,negligible,False
+CPA,Facebook,YouTube,652.2992,637.954,-14.3452,-2.1992,1.7552,0.07923822686165148,-0.0136,negligible,False
+CPA,Google Ads,Instagram,643.5534,640.71,-2.8434,-0.4418,0.3584,0.7200195234793991,-0.0028,negligible,False
+CPA,Google Ads,Website,643.5534,639.451,-4.1024,-0.6375,0.5104,0.6097582146718962,-0.004,negligible,False
+CPA,Google Ads,YouTube,643.5534,637.954,-5.5993,-0.8701,0.6997,0.48411610214159784,-0.0054,negligible,False
+CPA,Instagram,Website,640.71,639.451,-1.259,-0.1965,0.1623,0.8710564319282216,-0.0013,negligible,False
+CPA,Instagram,YouTube,640.71,637.954,-2.756,-0.4301,0.357,0.7211165081251975,-0.0028,negligible,False
+CPA,Website,YouTube,639.451,637.954,-1.4969,-0.2341,0.1912,0.8483431594738842,-0.0015,negligible,False
+ROAS,Email,Facebook,5.9884,5.99,0.0016,0.0263,-0.1175,0.9064425882770746,0.0009,negligible,False
+ROAS,Email,Google Ads,5.9884,6.0002,0.0118,0.1964,-0.879,0.3793900037668979,0.0068,negligible,False
+ROAS,Email,Instagram,5.9884,6.0015,0.0131,0.2182,-0.9769,0.3286047199498956,0.0076,negligible,False
+ROAS,Email,Website,5.9884,6.0018,0.0134,0.2232,-1.0007,0.3169936183512459,0.0077,negligible,False
+ROAS,Email,YouTube,5.9884,5.989,0.0006,0.0096,-0.0429,0.9657834974125212,0.0003,negligible,False
+ROAS,Facebook,Google Ads,5.99,6.0002,0.0102,0.17,-0.7586,0.4481098386590233,0.0059,negligible,False
+ROAS,Facebook,Instagram,5.99,6.0015,0.0115,0.1918,-0.8561,0.39196064770285133,0.0066,negligible,False
+ROAS,Facebook,Website,5.99,6.0018,0.0118,0.1969,-0.8796,0.37908098935854373,0.0068,negligible,False
+ROAS,Facebook,YouTube,5.99,5.989,-0.001,-0.0167,0.0746,0.9404994148031793,-0.0006,negligible,False
+ROAS,Google Ads,Instagram,6.0002,6.0015,0.0013,0.0217,-0.0973,0.9224883137647677,0.0008,negligible,False
+ROAS,Google Ads,Website,6.0002,6.0018,0.0016,0.0268,-0.1201,0.9043701871346009,0.0009,negligible,False
+ROAS,Google Ads,YouTube,6.0002,5.989,-0.0112,-0.1865,0.8352,0.4036357431144765,-0.0065,negligible,False
+ROAS,Instagram,Website,6.0015,6.0018,0.0003,0.0051,-0.0228,0.9818409346925485,0.0002,negligible,False
+ROAS,Instagram,YouTube,6.0015,5.989,-0.0125,-0.2081,0.9329,0.3508648190940692,-0.0072,negligible,False
+ROAS,Website,YouTube,6.0018,5.989,-0.0128,-0.2132,0.9566,0.3387852155150428,-0.0074,negligible,False
+Conversion_Rate,Email,Facebook,0.0801,0.0798,-0.0002,-0.2862,0.7283,0.46642114754051434,-0.0056,negligible,False
+Conversion_Rate,Email,Google Ads,0.0801,0.0802,0.0002,0.2051,-0.5222,0.6014983023163077,0.004,negligible,False
+Conversion_Rate,Email,Instagram,0.0801,0.0798,-0.0003,-0.3535,0.8996,0.3683523073671656,-0.007,negligible,False
+Conversion_Rate,Email,Website,0.0801,0.0801,0.0001,0.0808,-0.206,0.8368254859023887,0.0016,negligible,False
+Conversion_Rate,Email,YouTube,0.0801,0.0798,-0.0003,-0.368,0.9385,0.3480002027476903,-0.0073,negligible,False
+Conversion_Rate,Facebook,Google Ads,0.0798,0.0802,0.0004,0.4928,-1.2469,0.212443290731498,0.0097,negligible,False
+Conversion_Rate,Facebook,Instagram,0.0798,0.0798,-0.0001,-0.0675,0.1706,0.8645402680286982,-0.0013,negligible,False
+Conversion_Rate,Facebook,Website,0.0798,0.0801,0.0003,0.3681,-0.9323,0.3511887958769848,0.0072,negligible,False
+Conversion_Rate,Facebook,YouTube,0.0798,0.0798,-0.0001,-0.0819,0.2077,0.8354685231382389,-0.0016,negligible,False
+Conversion_Rate,Google Ads,Instagram,0.0802,0.0798,-0.0004,-0.5575,1.4177,0.1562709723115246,-0.011,negligible,False
+Conversion_Rate,Google Ads,Website,0.0802,0.0801,-0.0001,-0.124,0.3159,0.752069125817669,-0.0024,negligible,False
+Conversion_Rate,Google Ads,YouTube,0.0802,0.0798,-0.0005,-0.5719,1.4577,0.14491733370665263,-0.0113,negligible,False
+Conversion_Rate,Instagram,Website,0.0798,0.0801,0.0003,0.4359,-1.1033,0.26991711269213925,0.0085,negligible,False
+Conversion_Rate,Instagram,YouTube,0.0798,0.0798,-0.0,-0.0145,0.0367,0.9707185694827429,-0.0003,negligible,False
+Conversion_Rate,Website,YouTube,0.0801,0.0798,-0.0004,-0.4484,1.1426,0.25322051372857013,-0.0088,negligible,False
+ROI,Email,Facebook,4.9884,4.99,0.0016,0.0316,-0.1175,0.9064425882769696,0.0009,negligible,False
+ROI,Email,Google Ads,4.9884,5.0002,0.0118,0.2358,-0.879,0.37939000376686194,0.0068,negligible,False
+ROI,Email,Instagram,4.9884,5.0015,0.0131,0.2619,-0.9769,0.32860471994986296,0.0076,negligible,False
+ROI,Email,Website,4.9884,5.0018,0.0134,0.268,-1.0007,0.31699361835121387,0.0077,negligible,False
+ROI,Email,YouTube,4.9884,4.989,0.0006,0.0115,-0.0429,0.9657834974124683,0.0003,negligible,False
+ROI,Facebook,Google Ads,4.99,5.0002,0.0102,0.2041,-0.7586,0.44810983865906273,0.0059,negligible,False
+ROI,Facebook,Instagram,4.99,5.0015,0.0115,0.2302,-0.8561,0.39196064770288797,0.0066,negligible,False
+ROI,Facebook,Website,4.99,5.0018,0.0118,0.2363,-0.8796,0.3790809893585798,0.0068,negligible,False
+ROI,Facebook,YouTube,4.99,4.989,-0.001,-0.0201,0.0746,0.9404994148031266,-0.0006,negligible,False
+ROI,Google Ads,Instagram,5.0002,5.0015,0.0013,0.0261,-0.0973,0.9224883137647677,0.0008,negligible,False
+ROI,Google Ads,Website,5.0002,5.0018,0.0016,0.0321,-0.1201,0.9043701871346009,0.0009,negligible,False
+ROI,Google Ads,YouTube,5.0002,4.989,-0.0112,-0.2237,0.8352,0.4036357431144765,-0.0065,negligible,False
+ROI,Instagram,Website,5.0015,5.0018,0.0003,0.0061,-0.0228,0.9818409346925485,0.0002,negligible,False
+ROI,Instagram,YouTube,5.0015,4.989,-0.0125,-0.2497,0.9329,0.3508648190940692,-0.0072,negligible,False
+ROI,Website,YouTube,5.0018,4.989,-0.0128,-0.2558,0.9566,0.3387852155150428,-0.0074,negligible,False
+CTR,Email,Facebook,0.1419,0.1394,-0.0026,-1.8175,2.5446,0.01094295598184578,-0.0197,negligible,True
+CTR,Email,Google Ads,0.1419,0.141,-0.0009,-0.6549,0.909,0.36333436011577835,-0.007,negligible,False
+CTR,Email,Instagram,0.1419,0.1401,-0.0018,-1.2704,1.7698,0.07676666603424233,-0.0137,negligible,False
+CTR,Email,Website,0.1419,0.141,-0.0009,-0.6461,0.8962,0.3701234246605848,-0.0069,negligible,False
+CTR,Email,YouTube,0.1419,0.1405,-0.0014,-1.0149,1.4117,0.1580287780692396,-0.0109,negligible,False
+CTR,Facebook,Google Ads,0.1394,0.141,0.0017,1.1842,-1.6331,0.10245218747358173,0.0127,negligible,False
+CTR,Facebook,Instagram,0.1394,0.1401,0.0008,0.5573,-0.7713,0.4405023572975968,0.006,negligible,False
+CTR,Facebook,Website,0.1394,0.141,0.0017,1.1932,-1.6445,0.1000792561341853,0.0127,negligible,False
+CTR,Facebook,YouTube,0.1394,0.1405,0.0011,0.8175,-1.13,0.25848224305344564,0.0088,negligible,False
+CTR,Google Ads,Instagram,0.141,0.1401,-0.0009,-0.6196,0.8603,0.3896386395246677,-0.0067,negligible,False
+CTR,Google Ads,Website,0.141,0.141,0.0,0.0089,-0.0123,0.990199187191392,0.0001,negligible,False
+CTR,Google Ads,YouTube,0.141,0.1405,-0.0005,-0.3623,0.5024,0.6154092776851474,-0.0039,negligible,False
+CTR,Instagram,Website,0.1401,0.141,0.0009,0.6324,-0.8721,0.3831650069359016,0.0068,negligible,False
+CTR,Instagram,YouTube,0.1401,0.1405,0.0004,0.2589,-0.358,0.7203654232190106,0.0028,negligible,False
+CTR,Website,YouTube,0.141,0.1405,-0.0005,-0.3712,0.5144,0.6069905186473645,-0.004,negligible,False
+Engagement_Score,Email,Facebook,5.5002,5.4966,-0.0036,-0.0655,0.1626,0.870861760243186,-0.0013,negligible,False
+Engagement_Score,Email,Google Ads,5.5002,5.4899,-0.0103,-0.1864,0.4623,0.6438600342599867,-0.0036,negligible,False
+Engagement_Score,Email,Instagram,5.5002,5.4902,-0.01,-0.1826,0.4525,0.6508980986970916,-0.0035,negligible,False
+Engagement_Score,Email,Website,5.5002,5.5088,0.0086,0.1556,-0.387,0.6987828617256182,0.003,negligible,False
+Engagement_Score,Email,YouTube,5.5002,5.4851,-0.0151,-0.2748,0.6831,0.494576545167111,-0.0053,negligible,False
+Engagement_Score,Facebook,Google Ads,5.4966,5.4899,-0.0066,-0.1209,0.2984,0.7653933672311782,-0.0023,negligible,False
+Engagement_Score,Facebook,Instagram,5.4966,5.4902,-0.0064,-0.1171,0.2888,0.7727629060756083,-0.0022,negligible,False
+Engagement_Score,Facebook,Website,5.4966,5.5088,0.0122,0.2213,-0.5473,0.584144056542743,0.0042,negligible,False
+Engagement_Score,Facebook,YouTube,5.4966,5.4851,-0.0115,-0.2094,0.5178,0.6046223151224732,-0.004,negligible,False
+Engagement_Score,Google Ads,Instagram,5.4899,5.4902,0.0002,0.0038,-0.0095,0.9924592479062728,0.0001,negligible,False
+Engagement_Score,Google Ads,Website,5.4899,5.5088,0.0188,0.3426,-0.8463,0.39740795200102597,0.0066,negligible,False
+Engagement_Score,Google Ads,YouTube,5.4899,5.4851,-0.0049,-0.0886,0.2187,0.82691731813886,-0.0017,negligible,False
+Engagement_Score,Instagram,Website,5.4902,5.5088,0.0186,0.3388,-0.8363,0.4030169745820842,0.0065,negligible,False
+Engagement_Score,Instagram,YouTube,5.4902,5.4851,-0.0051,-0.0924,0.228,0.8196548525572462,-0.0018,negligible,False
+Engagement_Score,Website,YouTube,5.5088,5.4851,-0.0237,-0.4297,1.0673,0.2858395153737443,-0.0083,negligible,False
